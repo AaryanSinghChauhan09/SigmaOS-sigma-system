@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sigma-system-maintenance
-description: Maintain SigmaOS-sigma-system (system): GitHub repository has no published branch; component scope remains unclassified.
+description: "Maintain SigmaOS-sigma-system (system): GitHub repository has no published branch; component scope remains unclassified."
 ---
 
 # SigmaOS-sigma-system Maintenance & Parity Skill
