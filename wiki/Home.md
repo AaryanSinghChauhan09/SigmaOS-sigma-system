@@ -1,10 +1,10 @@
 # SigmaOS-sigma-system
 
-GitHub repository has no published branch; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-init.
 
 ## Overview
 
-`SigmaOS-sigma-system` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-sigma-system` — Scaffold stub — consolidated into SigmaOS-init. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
