@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-sigma-system
-- **Description:** GitHub repository has no published branch; component scope remains unclassified.
-- **Implementation:** Rust crate — 1 source file(s), ~84 LOC
+- **Description:** Scaffold stub — consolidated into SigmaOS-init
+- **Implementation:** Rust — 2 source file(s), ~114 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 
