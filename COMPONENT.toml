@@ -7,7 +7,7 @@ description = "Scaffold stub — consolidated into SigmaOS-init"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-sigma-system"]
 depends_on = []
 
 [maturity]
