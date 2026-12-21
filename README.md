@@ -1,6 +1,6 @@
 # SigmaOS-sigma-system
 
-- **Description:** GitHub repository has no published branch; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-init
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~84 non-empty LOC
 - **Tests:** `tests/` present
