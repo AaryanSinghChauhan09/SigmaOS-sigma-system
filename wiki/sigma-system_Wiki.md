@@ -1,6 +1,6 @@
 # SigmaOS-sigma-system Component Wiki
 
-GitHub repository has no published branch; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-init
 
 ## Component contract
 
