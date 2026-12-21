@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub repository has no published branch; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-init
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-sigma-system` · Version `0.1.0` · Kind `sigmaos_component` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
