@@ -3,7 +3,7 @@ name = "SigmaOS-sigma-system"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS sigma_system component"
+description = "Scaffold stub — consolidated into SigmaOS-init"
 
 [lib]
 name = "sigma_system"
