@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-init
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-sigma-system`
 - **Maturity:** Implemented
 - **Language:** rust
 
